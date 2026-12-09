@@ -8,22 +8,24 @@ Bacharelando em Ciência da Computação pela Universidade Federal do Cariri (UF
 
 ## 🛠️ Tech Stack
 **Languages & Data:**  
+
 ![Languages](https://skillicons.dev/icons?i=python,java,c,js)
 
 **Frameworks & Tools:**  
+
 ![Tools](https://skillicons.dev/icons?i=git,github,linux,vscode,docker,supabase,figma)
 
 ## 🏆 Certificados e Idiomas
 **Certificações:** 
-- Capacitação em Sistemas Embarcados e IA na borda | PNAAT - 2026
-- Minicurso de IA na borda | UFCA (CCT) - 2026
-- Educathon em IA | Instituto Eldorado + IBM - 2026
+- 📲 Capacitação em Sistemas Embarcados e IA na borda | PNAAT - 2026
+- 📹 Minicurso de IA na borda | UFCA (CCT) - 2026
+- 📚 Educathon em IA | Instituto Eldorado + IBM - 2026
 
 **Idiomas**
-- Inglês - Avançado
-- Espanhol - Intermediário
-- Português - Nativo
-- Japonẽs - Básico
+- 🇺🇸 Inglês - Avançado
+- 🇪🇸 Espanhol - Intermediário
+- 🇧🇷 Português - Nativo
+- 🇯🇵 Japonẽs - Básico
 
 
 
